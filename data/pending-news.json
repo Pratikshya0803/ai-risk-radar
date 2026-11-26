@@ -600,5 +600,30 @@
     "discovered_at": "2026-11-21T01:30:47.291294+00:00",
     "issue_number": 401,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/401"
+  },
+  {
+    "id": "2763187a46b1d0d50bab",
+    "platform": "ChatGPT",
+    "company": "OpenAI",
+    "type": "security",
+    "severity": "high",
+    "headline": "Pluto Security Research Reveals Massive Data Leak via ChatGPT-Built Websites - FF News",
+    "summary": "Unverified discovery. Matched risk signals: data leak. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "FF News",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM2M5ZG9HY3o1ellSZl81andhZnQxMFRMNHZlY1BlTjV3M2lKVkFYMjkxYWhMWVBNM3RBS0tKN0xzdzdmTW5ZRDUwTjFGUHBxVFluLVlwWUplc1RqS2NoWU9RNUIwU2x1cVJISy1MSXNlOTIySUhKdTVuRU5LUndqdHlwTm9aTV9ab1lBNUx6MTBScjFCLTVacjQ1WXBUa0tqZHhFNlpDdTRBellHN0s0OURTbw?oc=5",
+    "date": "Thu, 26 Nov 2026 21:28:47 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 55,
+    "matched_risk_terms": [
+      "data leak"
+    ],
+    "matched_platform_terms": [
+      "chatgpt"
+    ],
+    "discovered_at": "2026-11-26T23:49:51.214755+00:00",
+    "issue_number": 402,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/402"
   }
 ]
