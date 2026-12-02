@@ -625,5 +625,30 @@
     "discovered_at": "2026-11-26T23:49:51.214755+00:00",
     "issue_number": 402,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/402"
+  },
+  {
+    "id": "a0401ad8dc42f27bba2c",
+    "platform": "ChatGPT",
+    "company": "OpenAI",
+    "type": "operational",
+    "severity": "medium",
+    "headline": "OpenAI Faces Second Day of ChatGPT Outages and Codex Errors - cwibc.co.id",
+    "summary": "Unverified discovery. Matched risk signals: outage. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "cwibc.co.id",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WQUpVeVNXa2pIUzFhbWxSZFdXWWdlaVMzd3NoN2xKVlJ3YmJYc256VC1Xc1ljRTFNVzlHZ3RaQnF5c04yLUFrbS1vc3gtOUtlb0twTGRfV2xPaElnZDBobDFlSFM3a3NNVkVnd1QxRzBWTkk?oc=5",
+    "date": "Tue, 01 Dec 2026 20:28:00 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "low",
+    "capture_confidence_score": 50,
+    "matched_risk_terms": [
+      "outage"
+    ],
+    "matched_platform_terms": [
+      "chatgpt"
+    ],
+    "discovered_at": "2026-12-02T08:59:22.747560+00:00",
+    "issue_number": 403,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/403"
   }
 ]
