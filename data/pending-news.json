@@ -675,5 +675,30 @@
     "discovered_at": "2026-12-04T07:53:50.832102+00:00",
     "issue_number": 404,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/404"
+  },
+  {
+    "id": "43f3edbca3488b9f4923",
+    "platform": "Perplexity",
+    "company": "Perplexity AI",
+    "type": "security",
+    "severity": "high",
+    "headline": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI - Decrypt",
+    "summary": "Unverified discovery. Matched risk signals: hack. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "Decrypt",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZzlXdFhUbXRpMFdIMW4yZE9PWnIxVjYyZDVPQzJ6a3huc2ZHQWFpWHNpaS12Ry1DZlQwbmRyRkNrSFpwTlJFZ2ZqaHp0VzNncXQyYXdwSjhDcWprX0prV1BqRVNRaDM1TzBpTEdaalFhM19Uc0ozSUhoc3g3LW50ZHlDRFhsZktGbDk4?oc=5",
+    "date": "Wed, 02 Dec 2026 20:36:04 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 55,
+    "matched_risk_terms": [
+      "hack"
+    ],
+    "matched_platform_terms": [
+      "perplexity"
+    ],
+    "discovered_at": "2026-12-04T16:58:39.651576+00:00",
+    "issue_number": 405,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/405"
   }
 ]
