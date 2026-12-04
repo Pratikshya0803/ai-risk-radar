@@ -650,5 +650,30 @@
     "discovered_at": "2026-12-02T08:59:22.747560+00:00",
     "issue_number": 403,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/403"
+  },
+  {
+    "id": "a1a24506e2aac42e61bb",
+    "platform": "Perplexity",
+    "company": "Perplexity AI",
+    "type": "security",
+    "severity": "high",
+    "headline": "Perplexity Foils Autonomous AI Cyberattack, Two Other Companies Reportedly Breached - The 420.in",
+    "summary": "Unverified discovery. Matched risk signals: cyberattack. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "The 420.in",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84T19aNkJJbGNDQi1seGJuelhYQWt0N3hSTElsMElsSjd5ZjBzWDVpOGZJNnM4S1NxV3pSa3JGZU9ZMUZNTzFMcG5vT2xoNXpERFkwUXBnYnh4N3NzMXFkdV9FSHMxVi1qckdVdjRSVlY?oc=5",
+    "date": "Thu, 03 Dec 2026 13:57:48 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 55,
+    "matched_risk_terms": [
+      "cyberattack"
+    ],
+    "matched_platform_terms": [
+      "perplexity"
+    ],
+    "discovered_at": "2026-12-04T07:53:50.832102+00:00",
+    "issue_number": 404,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/404"
   }
 ]
