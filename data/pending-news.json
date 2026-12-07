@@ -700,5 +700,30 @@
     "discovered_at": "2026-12-04T16:58:39.651576+00:00",
     "issue_number": 405,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/405"
+  },
+  {
+    "id": "019576498e20cdb6a195",
+    "platform": "Perplexity",
+    "company": "Perplexity AI",
+    "type": "security",
+    "severity": "high",
+    "headline": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies - The Hacker News",
+    "summary": "Unverified discovery. Matched risk signals: hack. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "The Hacker News",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wSWVaREVvcHcwblp4VkE2YnZJbUU3MXNHTUxqTEJDN3Q2MHdTZEt2WlNiRzl4QjJsMVhLazhNNUR3ajF2eHBCY3RCOEhxTGhuS1JzeGdzOGdDNl9NcjVxRzhGTmhzb3RZQU9IY2ZBTnpzUERXT0ZKcjUzMGk?oc=5",
+    "date": "Thu, 03 Dec 2026 08:56:00 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 55,
+    "matched_risk_terms": [
+      "hack"
+    ],
+    "matched_platform_terms": [
+      "perplexity"
+    ],
+    "discovered_at": "2026-12-07T03:28:20.151845+00:00",
+    "issue_number": 406,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/406"
   }
 ]
