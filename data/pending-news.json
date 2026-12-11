@@ -725,5 +725,57 @@
     "discovered_at": "2026-12-07T03:28:20.151845+00:00",
     "issue_number": 406,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/406"
+  },
+  {
+    "id": "442d9b4396ad2098ffdd",
+    "platform": "ChatGPT",
+    "company": "OpenAI",
+    "type": "operational",
+    "severity": "medium",
+    "headline": "OpenAI rolls out a fix for ChatGPT web and Codex Web outages - Online Tech Tips",
+    "summary": "Unverified discovery. Matched risk signals: outage. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "Online Tech Tips",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92RXdwSmI1QzgwS0NfRjJva1dTYi1IMXpaRFNFdXE4WE1xRTJZdld1UW1nRTBVb0l2RFpRazlYVXhKYmIybnRwbUZOWkdyV2hnU1laUmktbkFPa0VfU0dkcURLMHFid3RtUUFTbHpscGlPQV8xcXp0NjEzMHl6TUU?oc=5",
+    "date": "Thu, 10 Dec 2026 13:39:52 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "low",
+    "capture_confidence_score": 50,
+    "matched_risk_terms": [
+      "outage"
+    ],
+    "matched_platform_terms": [
+      "chatgpt"
+    ],
+    "discovered_at": "2026-12-11T00:07:18.250408+00:00",
+    "issue_number": 407,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/407"
+  },
+  {
+    "id": "aa47c89ed197ad706a0f",
+    "platform": "Perplexity",
+    "company": "Perplexity AI",
+    "type": "security",
+    "severity": "high",
+    "headline": "Perplexity's Cairn attack is one of 10 AI-run hacking incidents so far - qz.com",
+    "summary": "Unverified discovery. Matched risk signals: hack, hacking, incident. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "qz.com",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95bVhfX1JBd1dwaXhVY3ZVdmFPaUFZUXd6MGZKalI3RlNLUFQxYkRrSE5jMWhyQnZnRTRMWjFkclpMR1VwajF0Q0MxX29GUFRpNlNycG82Y3lHTHotVXdmVDIzdER3Zw?oc=5",
+    "date": "Thu, 10 Dec 2026 22:35:28 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "high",
+    "capture_confidence_score": 75,
+    "matched_risk_terms": [
+      "hack",
+      "hacking",
+      "incident"
+    ],
+    "matched_platform_terms": [
+      "perplexity"
+    ],
+    "discovered_at": "2026-12-11T00:07:31.091022+00:00",
+    "issue_number": 408,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/408"
   }
 ]
