@@ -777,5 +777,30 @@
     "discovered_at": "2026-12-11T00:07:31.091022+00:00",
     "issue_number": 408,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/408"
+  },
+  {
+    "id": "3776c6efcc39440819a1",
+    "platform": "ChatGPT",
+    "company": "OpenAI",
+    "type": "legal",
+    "severity": "high",
+    "headline": "From ChatGPT to Deepfake Apps: A Running List of AI Lawsuits - The Fashion Law",
+    "summary": "Unverified discovery. Matched risk signals: lawsuit. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "The Fashion Law",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1lsUWlFQXE2ck0wdlZCaXRTOUdPQ2sxanMtdExpeGdHYnZkMEZwdGZjczJjeHBOd0NVbTNWV0dqcWd0WGlFWHNwcVk2OHMxNjBkMEppcUZEcTlYZ2ZfdHBJeHJWWE80TGMxd2ZWaDlyQWxLWldEa05aazB2STNBbnlYQWJEb2pmTXlHcTRDaW9odm5JTkVzZkQzbHRBamtMS1RRbTNn?oc=5",
+    "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 55,
+    "matched_risk_terms": [
+      "lawsuit"
+    ],
+    "matched_platform_terms": [
+      "chatgpt"
+    ],
+    "discovered_at": "2026-12-13T00:04:16.817708+00:00",
+    "issue_number": 409,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/409"
   }
 ]
