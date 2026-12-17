@@ -828,5 +828,31 @@
     "discovered_at": "2026-12-14T22:33:10.907495+00:00",
     "issue_number": 410,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/410"
+  },
+  {
+    "id": "85ec9d97cfca5c66b709",
+    "platform": "Claude",
+    "company": "Anthropic",
+    "type": "security",
+    "severity": "high",
+    "headline": "Hackers exploit Vite flaw to steal Claude Code, Codex, and Antigravity credentials - CSO Online",
+    "summary": "Unverified discovery. Matched risk signals: hack, exploit. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "CSO Online",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZUQwZklaOEZFd1ZRdzE2Tzlra0hpS2VfZmI4ZUFiWXJ0dUJob3ZfaU1qM1Y1cWExOW1taEJ6QUozWWQ3T21yREhsQmRjNGF3WmxMMFJHcEVrcnYwbzRqLXVHVmdWTWRCOW9GRkl0T1liX20wc0UzeFpkWDY2UnBUV1BVMEFNLWFBWF9VWE5tRmFpTXl5NXJQd2E0Z0dMb0NQOVliSExGc1YtZ1NVSXhUdzhtUmxxYzJEQUZlRlFudnRYaXBCakE?oc=5",
+    "date": "Mon, 14 Dec 2026 11:57:06 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 65,
+    "matched_risk_terms": [
+      "hack",
+      "exploit"
+    ],
+    "matched_platform_terms": [
+      "claude"
+    ],
+    "discovered_at": "2026-12-17T19:44:02.190744+00:00",
+    "issue_number": 411,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/411"
   }
 ]
