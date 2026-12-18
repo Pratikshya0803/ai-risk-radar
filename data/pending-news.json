@@ -879,5 +879,31 @@
     "discovered_at": "2026-12-18T05:17:38.596796+00:00",
     "issue_number": 412,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/412"
+  },
+  {
+    "id": "d47e72fc7e8c09f1b2fd",
+    "platform": "Copilot",
+    "company": "Microsoft",
+    "type": "legal",
+    "severity": "high",
+    "headline": "Insights From The Pending Copilot Class Action Lawsuit - Legal 500",
+    "summary": "Unverified discovery. Matched risk signals: lawsuit, class action. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "Legal 500",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRHZvWVFLWVNZb1BoVlNoTDZRbldpZFVDRU9XallYR1pYbVV2TTZ6WElLZlM4V0xyd0lNeTdsY09NbHVkLWRtNEZPSllRdGdjWllTa1ZBd1E2OFZ2MlJiZ005NlptOG95LWFXWGkxTlN6YVZ4UWRvaVBCUUpCRmZhMnFZZmRQZTVGYTlENGdlMDF5Qm96UmpRc0J2LVprdmpnbl9IS09ma2ItakVMcHFZZFk3c0UwSWdlVllyRUtTUnYzYkd5cDRj?oc=5",
+    "date": "Thu, 17 Dec 2026 22:00:59 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 65,
+    "matched_risk_terms": [
+      "lawsuit",
+      "class action"
+    ],
+    "matched_platform_terms": [
+      "copilot"
+    ],
+    "discovered_at": "2026-12-18T12:40:26.825386+00:00",
+    "issue_number": 413,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/413"
   }
 ]
