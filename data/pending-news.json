@@ -854,5 +854,30 @@
     "discovered_at": "2026-12-17T19:44:02.190744+00:00",
     "issue_number": 411,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/411"
+  },
+  {
+    "id": "618a5bac671ac741c3d5",
+    "platform": "Gemini",
+    "company": "Google",
+    "type": "legal",
+    "severity": "low",
+    "headline": "EXPLAINED | Elon Musk sued over Grok. Why are ChatGPT, Gemini and other AI giants in legal trouble? - Open Magazine",
+    "summary": "Unverified discovery. Matched risk signals: sued. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "Open Magazine",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVDJmN3drRmhVTk1QcG9HVVdVNUFCVmFnZGowcmUxclpWY2NxRlF4b0gzUUI3c3FrcURvVmxBY2dGR0dQTU1JV1JTVVRZUkRTMHdRa2owREVTeXEwY1RCbXVZMzFMeTVoQ1p3Y3Yyemdvc3ZMSFRaSDcwMlNXbmtTRFl2RFNwclRRN1FPemlFd2FmVzQ3eGpYX3BMU1ZnZHlIUVY3VVRXejFXZGt1V1dvV1VlaTFFeWtmS09yaXZMZWc5MzdHRG1j?oc=5",
+    "date": "Fri, 18 Dec 2026 03:32:28 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 55,
+    "matched_risk_terms": [
+      "sued"
+    ],
+    "matched_platform_terms": [
+      "gemini"
+    ],
+    "discovered_at": "2026-12-18T05:17:38.596796+00:00",
+    "issue_number": 412,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/412"
   }
 ]
