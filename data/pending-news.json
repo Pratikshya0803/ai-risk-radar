@@ -905,5 +905,32 @@
     "discovered_at": "2026-12-18T12:40:26.825386+00:00",
     "issue_number": 413,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/413"
+  },
+  {
+    "id": "4d46ff72a6e1d4501742",
+    "platform": "Perplexity",
+    "company": "Perplexity AI",
+    "type": "privacy",
+    "severity": "medium",
+    "headline": "Perplexity faces class action over alleged Comet tracking despite privacy settings - Top Class Actions",
+    "summary": "Unverified discovery. Matched risk signals: privacy, tracking, class action. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "Top Class Actions",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSzlYY1hEWHNSMzBNQUNjV1RZa0loTlBfYXNMREdsVE5OUEJPSWVTQmMwQmFWWUtvOEdvRGlZalAwTHRMOEV2Mk5uTmFaTVViQlVjMHhhc3dPNTRsUUhoODF4T3ZIMmhuX0JpYXIySnJEOUZRMXFSOFJIQWxZMGVRaFRybFc1eHdrYTE5Snh2UFViMm9Ta24xcXp3ZllsbDJnREVQZUFiUkZwbjdncFpkd0FNX2FackItcDFlTGRzMWlGb3pUR2lQQ2JNVldtWi1pTFl5Z3RKY3lvWEhR?oc=5",
+    "date": "Mon, 14 Dec 2026 15:04:41 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 70,
+    "matched_risk_terms": [
+      "privacy",
+      "tracking",
+      "class action"
+    ],
+    "matched_platform_terms": [
+      "perplexity"
+    ],
+    "discovered_at": "2026-12-19T12:21:07.102468+00:00",
+    "issue_number": 414,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/414"
   }
 ]
