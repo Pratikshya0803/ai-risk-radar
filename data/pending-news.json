@@ -957,5 +957,30 @@
     "discovered_at": "2026-12-20T20:02:09.619132+00:00",
     "issue_number": 415,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/415"
+  },
+  {
+    "id": "8acaaa1599c73de2c35c",
+    "platform": "Copilot",
+    "company": "Microsoft",
+    "type": "operational",
+    "severity": "medium",
+    "headline": "GitHub Actions Paralyzed for 9 Hours, Triggering Cascading Outages Across Copilot and Pages - BigGo Finance",
+    "summary": "Unverified discovery. Matched risk signals: outage. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sam1zdHdqTE0yTWJubEFIV0lzM2JuM3pnXzZFQWxlejhZT3ctSld4aDVoUHdhZGhLNm1jUzVRVzdmYTE2bUdncXBRc1FtaG9Vem05LWNlMk1rN3JxVlEtZGtFTGdvTmhOZm1ZNjdJTU03dVJXdkE?oc=5",
+    "date": "Sun, 20 Dec 2026 02:14:35 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "low",
+    "capture_confidence_score": 50,
+    "matched_risk_terms": [
+      "outage"
+    ],
+    "matched_platform_terms": [
+      "copilot"
+    ],
+    "discovered_at": "2026-12-20T23:31:43.586244+00:00",
+    "issue_number": 416,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/416"
   }
 ]
