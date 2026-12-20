@@ -932,5 +932,30 @@
     "discovered_at": "2026-12-19T12:21:07.102468+00:00",
     "issue_number": 414,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/414"
+  },
+  {
+    "id": "1bbc932c4ebd44b7aefa",
+    "platform": "Copilot",
+    "company": "Microsoft",
+    "type": "operational",
+    "severity": "medium",
+    "headline": "2026 Cloud Outages: Microsoft 365, Copilot and AWS Failures Offer Recovery Lessons - Windows Forum",
+    "summary": "Unverified discovery. Matched risk signals: outage. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "Windows Forum",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSExod3BYVkFmTVhsV3d0SU9RSFl0bmZjUmZ6RWlZUjFmTGhwN2dvX0xpTzdEcWtlVHFBWmFkQU1uWTk4MnJyUTRCb1g1MTBHRkhaV1lIUVRhbnFua0JXNmhjSlcxUi1yUU8xU3RfWGNPQW14N2tFM0VHcWNIZGNEQXl0MEJwX01yemZTY1djcmw3X3BkSHBfOUlUemhlZnBBNm1oSHZqX19zek1rR2lWRmJyNzNrVkZFZlE?oc=5",
+    "date": "Sat, 19 Dec 2026 12:52:52 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "low",
+    "capture_confidence_score": 50,
+    "matched_risk_terms": [
+      "outage"
+    ],
+    "matched_platform_terms": [
+      "copilot"
+    ],
+    "discovered_at": "2026-12-20T20:02:09.619132+00:00",
+    "issue_number": 415,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/415"
   }
 ]
