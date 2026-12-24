@@ -1007,5 +1007,30 @@
     "discovered_at": "2026-12-22T11:32:37.686999+00:00",
     "issue_number": 417,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/417"
+  },
+  {
+    "id": "4e6215dd83eff64b340c",
+    "platform": "Cohere",
+    "company": "Cohere",
+    "type": "regulatory",
+    "severity": "low",
+    "headline": "Cohere Aleph Alpha Deal Closes With No Price, No Named Regulators, No Named Customers - Tech Times",
+    "summary": "Unverified discovery. Matched risk signals: regulator. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "Tech Times",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU21xeEQ4NlM2QVRjYWdZeWpvU2FBQ1NFNzM3TWtHYUxzWVFnbWxmaFdUTHFLLU80S2k2T0hPRXVVRFZmNVhWclhVMGRGMFJSdjhkajFObklSU2RLYUhfQ1RhYnBVYTYyR0FfaUNGSFlJNW5IeHp5RVNGamVLWnNCRkxvX0Q4djV1MUFsR3ZDa1JLOEVxRENSUExOR1pQNnRnWnQxM051QXl3VC1VTVVpOTBZN1lXbkNKQ2xueXpaalpDcDRraS1ranBxQUZ4UQ?oc=5",
+    "date": "Thu, 24 Dec 2026 09:05:10 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 55,
+    "matched_risk_terms": [
+      "regulator"
+    ],
+    "matched_platform_terms": [
+      "cohere"
+    ],
+    "discovered_at": "2026-12-24T16:28:17.963991+00:00",
+    "issue_number": 418,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/418"
   }
 ]
