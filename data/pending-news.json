@@ -1057,5 +1057,55 @@
     "discovered_at": "2026-12-27T14:31:38.988788+00:00",
     "issue_number": 419,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/419"
+  },
+  {
+    "id": "355115f1a9b5213d7098",
+    "platform": "Mistral",
+    "company": "Mistral AI",
+    "type": "security",
+    "severity": "high",
+    "headline": "A Cyberattack Hit Mistral AI’s Assistant. What It Means for Users’ Files and Chats - Around Prague",
+    "summary": "Unverified discovery. Matched risk signals: cyberattack. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "Around Prague",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQzYydE14VDdNZUZObnV5R19LcDRPSk1qamtDUkJya2RPQ1oxRGNObGR0Uk5yZXZHc0diMGlraVlBMXdMUE1WaXRTN3E1M05ORU12a1VNVGZ5RFY5X29KQ3NxOVp5b1BLaE1mb2M5WTh2S2xFRTlodEJIRUI1NmdJcEJ5Q1kwbWlteGZBYWdrbXNNNWhzTS1fODMxckphbVBTVHNUMEs0YVJlVGV6UG8yRXMzazdxaWYxWEtiaHRhdw?oc=5",
+    "date": "Sun, 27 Dec 2026 18:50:05 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 55,
+    "matched_risk_terms": [
+      "cyberattack"
+    ],
+    "matched_platform_terms": [
+      "mistral"
+    ],
+    "discovered_at": "2026-12-27T19:43:53.119008+00:00",
+    "issue_number": 420,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/420"
+  },
+  {
+    "id": "101a734663c6d25789ae",
+    "platform": "Mistral",
+    "company": "Mistral AI",
+    "type": "security",
+    "severity": "high",
+    "headline": "Mistral AI confirms security breach affecting Vibe - KarloBag.eu",
+    "summary": "Unverified discovery. Matched risk signals: security breach. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "KarloBag.eu",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVjBmYUNPaGhtTk94OVY2d1dhSHQ4UENqX0FJRW91T3BUU1dXSjFqdUhPY1hXT2N5MXZnZ0dtRG5hV3FjcTloTWE4WmZneWVfQTNxV3E5emdvWjVTV1N5R1ktbm9XTjNaOVFodlpqaDJoaVVSVlB5T0FQVF9fOGZ2WE5tWjhjd0pUalltVTk3dDFoUEJ2aFpsMEl0YV92N0h5NDdLaF9kZ2RMa01ZSFNsblNNei1heFBKUEI1S0ZR?oc=5",
+    "date": "Sun, 27 Dec 2026 19:19:46 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 55,
+    "matched_risk_terms": [
+      "security breach"
+    ],
+    "matched_platform_terms": [
+      "mistral"
+    ],
+    "discovered_at": "2026-12-27T19:43:53.119151+00:00",
+    "issue_number": 421,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/421"
   }
 ]
