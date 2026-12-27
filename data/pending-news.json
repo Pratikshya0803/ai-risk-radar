@@ -1032,5 +1032,30 @@
     "discovered_at": "2026-12-24T16:28:17.963991+00:00",
     "issue_number": 418,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/418"
+  },
+  {
+    "id": "a8b44c59a3014bb7ec74",
+    "platform": "Mistral",
+    "company": "Mistral AI",
+    "type": "security",
+    "severity": "high",
+    "headline": "Cyberattack at Mistral AI: the French artificial intelligence giant alerts its users - French Breaches",
+    "summary": "Unverified discovery. Matched risk signals: cyberattack. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "French Breaches",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDN2WTBVWDBkS2w4MjZGSTJsZEVmREtlUzBlR3pmTm56OTlXbmY5TmFBM1ExeGJPTk9qYWlZUVA0b2c5c2NqMzRIamN1RzNfa0U5dEh1cTFraW5sUTJxTmNCRUhVWEI5S2FfVjIzTEdNTGJHSTNNMjB3aVZOMFIwMGs3RU5RVXAtYXY1cVE5RHdhN0lDbXpBc0M3TlB4ZUdfd0tTUFM4eGJDWXRZMTBMRC13OUYxUnBQM2c?oc=5",
+    "date": "Sun, 27 Dec 2026 12:10:52 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 55,
+    "matched_risk_terms": [
+      "cyberattack"
+    ],
+    "matched_platform_terms": [
+      "mistral"
+    ],
+    "discovered_at": "2026-12-27T14:31:38.988788+00:00",
+    "issue_number": 419,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/419"
   }
 ]
