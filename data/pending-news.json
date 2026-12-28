@@ -1157,5 +1157,55 @@
     "discovered_at": "2026-12-28T06:22:24.068410+00:00",
     "issue_number": 423,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/423"
+  },
+  {
+    "id": "b0fcee2c1ba2da82e61b",
+    "platform": "Mistral",
+    "company": "Mistral AI",
+    "type": "security",
+    "severity": "high",
+    "headline": "Mistral AI Discloses Security Breach Affecting Vibe Users - SecurityWeek",
+    "summary": "Unverified discovery. Matched risk signals: security breach. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "SecurityWeek",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcmFiUDhMVzBMbkRJY00teGdXN3FETTNhRjFyUlhqZmM5Q0xDcXluYjlWLVl3dEJBTGEwdkxVMHVZdE9lNUw3bW5ZNGhSc0gzUzl4WGtBQ1NzSXBrd1FYOTcwaXM5aEtRaUhZVFRfQW11VXVFSExmcjZsZ2kxd2J4Sk9vSmV1Skh6YlliVXNfOXnSAZYBQVVfeXFMTU9IcmxYdWU1UkR4Umk3WmJwdlVPRkZvRnRpNlJqOC1vMW1DQzJtYXFXcWV3ekQyZ1J5d0dZeGZNaVgwQTJ5bEF5OVh0YnR0SVpEZUlvZC1VbnhhcGhneWxtMTJBd2RQUlVXQWFCRG1HMzFGdkJWZThuMVlseXJsNEtXX1RrXzVLVUdZMXBNYnU2MHcxNnhB?oc=5",
+    "date": "Mon, 28 Dec 2026 12:15:22 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 55,
+    "matched_risk_terms": [
+      "security breach"
+    ],
+    "matched_platform_terms": [
+      "mistral"
+    ],
+    "discovered_at": "2026-12-28T17:44:58.746985+00:00",
+    "issue_number": 424,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/424"
+  },
+  {
+    "id": "fa144e86489b1fef5087",
+    "platform": "Mistral",
+    "company": "Mistral AI",
+    "type": "operational",
+    "severity": "low",
+    "headline": "France’s Mistral shuts down affected AI test environments after security incident - Traders Union",
+    "summary": "Unverified discovery. Matched risk signals: incident. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "Traders Union",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV1JndjlYNWlhOG9DVGRqX1FVQldtZ2ZwNlFSOW13akZhSHBJaF9BNHZteVNGUU50N1JEYWt5aU5Uak1KM2RFc1hkbmZwazl2bGV3X2dMRHFNOEFpSFkwdmx1ZnJlbmphYXZZMlVkOEl6dDR2allJS3RhamZqUk0tak1IbDJ0OUJDaDVUblBtZDNvV0xyUjQ3alJoNWk?oc=5",
+    "date": "Mon, 28 Dec 2026 01:41:26 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "low",
+    "capture_confidence_score": 50,
+    "matched_risk_terms": [
+      "incident"
+    ],
+    "matched_platform_terms": [
+      "mistral"
+    ],
+    "discovered_at": "2026-12-28T17:44:59.971250+00:00",
+    "issue_number": 425,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/425"
   }
 ]
