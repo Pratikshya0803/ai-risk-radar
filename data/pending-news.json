@@ -1107,5 +1107,55 @@
     "discovered_at": "2026-12-27T19:43:53.119151+00:00",
     "issue_number": 421,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/421"
+  },
+  {
+    "id": "e022fa8cb1601c9c4f83",
+    "platform": "Mistral",
+    "company": "Mistral AI",
+    "type": "operational",
+    "severity": "low",
+    "headline": "Mistral Security Incident: What It Means for Customers of the French AI Company - Around Prague",
+    "summary": "Unverified discovery. Matched risk signals: incident. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "Around Prague",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTm1oUVJxdFQ5U19KZlhvQXJ0Mmd2VkJxU2VJb3lmYWs3cTlyRlhTYU1KNHNMQUZpWVdfc1NvZkdlMFoyZDZzdkUxZXFqc2tpbUQ2dmU3dkg0ZHJWVDFnTG93TWFwWTBEbGx2a3JXbHpTT0ZEaFBwTjV2anRKN1RiaEhvaVNwUU11ZVlSQVYzTUJCTnFzaVQ3QndETnJHcEFWQ05mTTVwUmhUZnNJTWY1djNrZVAzNkNMNzVqeXVR?oc=5",
+    "date": "Mon, 28 Dec 2026 01:08:37 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "low",
+    "capture_confidence_score": 50,
+    "matched_risk_terms": [
+      "incident"
+    ],
+    "matched_platform_terms": [
+      "mistral"
+    ],
+    "discovered_at": "2026-12-28T06:22:24.068281+00:00",
+    "issue_number": 422,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/422"
+  },
+  {
+    "id": "ff8c76900e657bdc67ee",
+    "platform": "Mistral",
+    "company": "Mistral AI",
+    "type": "privacy",
+    "severity": "low",
+    "headline": "Mistral AI says intruder accessed Vibe sandboxes, scope of customer data exposure unclear - Crypto Briefing",
+    "summary": "Unverified discovery. Matched risk signals: data exposure. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "Crypto Briefing",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11WWN2TGQ4dHVCblN5ZDBHLWRWOGI0TWdxQkxzLTlHUXllTFNKdVNETjBZTFpJcnJyU2JVQ0hlc0VQQWR0X2k0MFoyTlJtUHRacVhuVjNYbjBUd0FjRWM4OXVZLVdoaU5XUlRmTkxYSkNKRGNoR0dIRQ?oc=5",
+    "date": "Mon, 28 Dec 2026 05:06:21 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "low",
+    "capture_confidence_score": 50,
+    "matched_risk_terms": [
+      "data exposure"
+    ],
+    "matched_platform_terms": [
+      "mistral"
+    ],
+    "discovered_at": "2026-12-28T06:22:24.068410+00:00",
+    "issue_number": 423,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/423"
   }
 ]
