@@ -1357,5 +1357,82 @@
     "discovered_at": "2026-12-29T09:30:21.813953+00:00",
     "issue_number": 431,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/431"
+  },
+  {
+    "id": "9fc06981abfad6f02a9a",
+    "platform": "Gemini",
+    "company": "Google",
+    "type": "security",
+    "severity": "high",
+    "headline": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
+    "summary": "Unverified discovery. Matched risk signals: hack. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+    "date": "Tue, 29 Dec 2026 17:09:15 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 55,
+    "matched_risk_terms": [
+      "hack"
+    ],
+    "matched_platform_terms": [
+      "gemini"
+    ],
+    "discovered_at": "2026-12-29T17:57:48.689943+00:00",
+    "issue_number": 432,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/432"
+  },
+  {
+    "id": "72021457d21a96b0ef05",
+    "platform": "Gemini",
+    "company": "Google",
+    "type": "security",
+    "severity": "high",
+    "headline": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack - The Hacker News",
+    "summary": "Unverified discovery. Matched risk signals: cyberattack, hack. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "The Hacker News",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGVkNzJXWUUxTHVwSzZRRlVRWW9ZWG01Ry1CX3A3dnNYaWVaUHI5aUlocUMzNE9TZVFqMExFSExPa2lPb0JzMXNDdVRGZVpqc0U2SXNsTHN6X3RDSmVYSUVQZ2RuM0RYcGI1QkhRWUdtWjc2ZGZYTV9ma3VKWExfemhnRQ?oc=5",
+    "date": "Tue, 29 Dec 2026 16:11:00 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 65,
+    "matched_risk_terms": [
+      "cyberattack",
+      "hack"
+    ],
+    "matched_platform_terms": [
+      "gemini"
+    ],
+    "discovered_at": "2026-12-29T17:57:48.690046+00:00",
+    "issue_number": 433,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/433"
+  },
+  {
+    "id": "90c9b514890e0d981254",
+    "platform": "Mistral",
+    "company": "Mistral AI",
+    "type": "security",
+    "severity": "high",
+    "headline": "Mistral AI suffers security breach, warns of possible exposure of user data - varindia",
+    "summary": "Unverified discovery. Matched risk signals: security breach, user data. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "varindia",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQWJSbXRnS2FlU19KdzM3VU9sV1BjWHM0TEs3dGZ1Nkk2ZEdINXk5TjdzSFB3UlJvWGcxOXdPQzVtZi0wZW1MOG5CLXliNmVtV2dFaU9GRkR3dnNQOXY3MDdUcmZWVnJab2J3ZE4zU0dPcjE4Y1M5SnRJU2dISmd6dDhSdFRORDRQQW5jM1gzbDBMNEZKSEF4YWxXWllORkdUMVBScS1lRQ?oc=5",
+    "date": "Tue, 29 Dec 2026 10:53:13 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 65,
+    "matched_risk_terms": [
+      "security breach",
+      "user data"
+    ],
+    "matched_platform_terms": [
+      "mistral"
+    ],
+    "discovered_at": "2026-12-29T17:57:58.428813+00:00",
+    "issue_number": 434,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/434"
   }
 ]
