@@ -1434,5 +1434,107 @@
     "discovered_at": "2026-12-29T17:57:58.428813+00:00",
     "issue_number": 434,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/434"
+  },
+  {
+    "id": "a20ed22f89002bda97b3",
+    "platform": "Gemini",
+    "company": "Google",
+    "type": "security",
+    "severity": "high",
+    "headline": "Google Working to Identify Hacker Who Stole Gemini AI Code - SecurityWeek",
+    "summary": "Unverified discovery. Matched risk signals: hack. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "SecurityWeek",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNclhOTllaRGpiNGlqSVFQU3RYbnF4OTkybzJVNFFoaEcySEM2Y0ducUt3dEI1UnFxV3lZN3JrcUE4UUJ1bTY1cnEzckk4bXI1SHZVRjJaNzBNbF9FbVloeWxFMm5oU0pxdUNGV2lGTlJaTlVTUnlSU0hDVEE2RWJBYmhkU1F0QVloc0hRZXJVWDFqQdIBlwFBVV95cUxNeF9yZnRMd0pXc0JkeXM5emhOb1gzc2xiQzgtN3IydVpqM2JZU1BJQ1NYLWMtSEtIbXlvck1JNEV3UVA3OVpmeFdWZG81WDNyazFrV1NBem45YTFDcWtQbGtORVZDY2s3NGFPTHhwd01tTjF6ZEhYV0RsM2FBZzRfdDhUakxOdzhqX3M1a2hCczNzVm5SRHFV?oc=5",
+    "date": "Tue, 29 Dec 2026 17:58:28 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 55,
+    "matched_risk_terms": [
+      "hack"
+    ],
+    "matched_platform_terms": [
+      "gemini"
+    ],
+    "discovered_at": "2026-12-29T23:33:58.182412+00:00",
+    "issue_number": 435,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/435"
+  },
+  {
+    "id": "58cef85b633f916261f4",
+    "platform": "Gemini",
+    "company": "Google",
+    "type": "security",
+    "severity": "high",
+    "headline": "Google hacked, unknown intruder exploits employee credential to steal Gemini 4 code - India Today",
+    "summary": "Unverified discovery. Matched risk signals: hack, hacked, exploit. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "India Today",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQk85cnpTRXB1b0xxa2trZ1gyU205TkpTMTdtQ1hiR3FneUZjVWFyWjVXQW1DVzZjR1pJdjhYN3VVMTZmR3BMTGRvYklpQlVYTXY3TFlMU2kybzl2REVyNlJLdm9sR3NaTEx3ZlZKNndXMzB4dGpJV1ZkakNuRHFrVXFuN1pnX3cwSUQtbWtBakEwY1NKMlRjSFQ2UnRwdGpaTW1Za2l6OVZ0TjdPTU0yVlllQ3RIY2V1eEZqVkRXN2dTZkRadUJhcE4yZXY5OFMtcjAxX2pwejB4WGczTGJiQmRWd9IB6AFBVV95cUxOMjAtaTlwam5KR0V3N2hRMkVzMEttclE3aHBScTc5dGtvcExuWmZvMnlBQ3dUVWhHVEgyUERuUlNnejBYd1AzNVA3NjlHbEtSN3RiLVloVHVSOHFSYTNtYmRSM21RcHhobHFvZlp6YXZYMVV6WUxMNTVPWXVER3l0YVYwYlpzNjFxM19OM2o1a0NBMjZfNVViM1M2M1NsZmlfbFN3aGM5S2FUdmNSOXU3TWVIT3FwR2hMdDhXaDktWS15M0dLRmFkQXUyTE9IYlZvMTl4eEFjNy1hSVVZcGRJcm1GTlRSSDRq?oc=5",
+    "date": "Tue, 29 Dec 2026 15:55:57 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "high",
+    "capture_confidence_score": 75,
+    "matched_risk_terms": [
+      "hack",
+      "hacked",
+      "exploit"
+    ],
+    "matched_platform_terms": [
+      "gemini"
+    ],
+    "discovered_at": "2026-12-29T23:33:58.182568+00:00",
+    "issue_number": 436,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/436"
+  },
+  {
+    "id": "882d61e70dc04e26fe2c",
+    "platform": "Gemini",
+    "company": "Google",
+    "type": "security",
+    "severity": "high",
+    "headline": "Google confirms hackers stole Gemini 4 AI model code in breach - BleepingComputer",
+    "summary": "Unverified discovery. Matched risk signals: hack. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "BleepingComputer",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcENHTUlIOU5ObTFONVR4MVV3X3lKaF81Vk53Yi1vYm5oQk81Z295SjltMDJUaEZ0ZlU4Y1lZenhkQTZEbFVRNGhDRmVBb0FJbUNKVFdTUkd5M3ZrcnNva0VMaDFFMXAtQkNBY2V6c0xsT3JjUS0wVzhEaVhHQXhUcWpyXzE2ZlJHelRXUDBQdWkzQms5SUM4YWZHdmVHaWJ0UXZpN0hqWTFBUk1zOWN3?oc=5",
+    "date": "Tue, 29 Dec 2026 15:00:16 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 55,
+    "matched_risk_terms": [
+      "hack"
+    ],
+    "matched_platform_terms": [
+      "gemini"
+    ],
+    "discovered_at": "2026-12-29T23:33:58.679962+00:00",
+    "issue_number": 437,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/437"
+  },
+  {
+    "id": "7464336c3e478d6811f3",
+    "platform": "Hugging Face",
+    "company": "Hugging Face",
+    "type": "regulatory",
+    "severity": "low",
+    "headline": "US Lawmakers From Both Parties Team Up on TRACE Act, Would Require Real-Name Verification for Open-Source AI Downloads on GitHub and Hugging Face - BigGo Finance",
+    "summary": "Unverified discovery. Matched risk signals: lawmakers. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YMDIzOEFHV09mNzVCMDVnM2I0OEpUTERtQjJKb1F2d1dlLTh6aG5Vb21zMjRaOUFNTm5Wc00xSDd3c1hWcEloUHFZbUFBck1YRFJfYkQxZ2lsMUtNNXVfWUd5V2ZzdkF2WkVJMjIzS2N5cThCenc?oc=5",
+    "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 55,
+    "matched_risk_terms": [
+      "lawmakers"
+    ],
+    "matched_platform_terms": [
+      "hugging face"
+    ],
+    "discovered_at": "2026-12-29T23:34:12.109824+00:00",
+    "issue_number": 438,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/438"
   }
 ]
