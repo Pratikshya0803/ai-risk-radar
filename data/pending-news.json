@@ -1307,5 +1307,55 @@
     "discovered_at": "2026-12-29T01:51:40.796227+00:00",
     "issue_number": 429,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/429"
+  },
+  {
+    "id": "ac72b9be6fef72a94acf",
+    "platform": "ChatGPT",
+    "company": "OpenAI",
+    "type": "operational",
+    "severity": "medium",
+    "headline": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix - BleepingComputer",
+    "summary": "Unverified discovery. Matched risk signals: outage. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "BleepingComputer",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbm5yWWo2OFhqdzhLMGZTNlhINE5VUWppVm5sVl9wTGp1QWlvLUpjRHlNSGFTNWlLVmlJa3FhRlVseTlfTWRtUjZzS3dQUVQ3amxLcXlXaENUWTdUWU5KcjU1SG11aVV1MEhGVG83eW5CVDNHNFU4NzdDWmpWZU0tRnJ3dVA0OXdicmxTQ1FFS1NEcDluM3p1OXp1aTZRQUdSV1Q2Mk84N3BUUWgwTjJDeFRCNDlieEExWGI5WV9TY3dKZDA0SnJZenI3dWFZM2w2Y0sw0gHYAUFVX3lxTE1NekNYWWVvc2lsVW1mTnpGR2dZbVVFR3pzbXdTUzhObnZvMXY1RW9MTzhpS3VLc1BOVHhXMzhYVnltUHlNVjN3dFNPSGdPRGxrRG5CdV9XNEdYZUE5MnpkQkZYWU5idFlSc1R5emNLdHZjNURUeUVxLW04RHVkY25UY0hZdUJWeGF0ZTNDNjVmc3RpcGtLWTZwM0xJZFdpYlU1QWRmSUNiRldRTS1OZ3pwSXZxdzZFQ3IzRzdnb2RSWnRkT2xVODJzZEg3NkpDN2VqdXE1S3NseA?oc=5",
+    "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "low",
+    "capture_confidence_score": 50,
+    "matched_risk_terms": [
+      "outage"
+    ],
+    "matched_platform_terms": [
+      "chatgpt"
+    ],
+    "discovered_at": "2026-12-29T09:30:09.046121+00:00",
+    "issue_number": 430,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/430"
+  },
+  {
+    "id": "e5281d538ca987c54406",
+    "platform": "Mistral",
+    "company": "Mistral AI",
+    "type": "operational",
+    "severity": "low",
+    "headline": "Mistral reports security incident exposing customer AI sandboxes and credentials - TechGig",
+    "summary": "Unverified discovery. Matched risk signals: incident. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "TechGig",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY3VDRm9ta20wcVp3N1JFck1zNi05WnVoVlVKX2hCSndqX0VhXzFJQTNkdmw0cll6bjR2N2laMmxUaXlkX1B2dXEwWjVJS0ZpZFk3N0k1X1ExLV85YnhfNWl5MVhzdUd3bWd4cWMwYXZ3VlN2aGVXYmN0cWNPWjZLS0pOaUNxVWhRbEs4NVFLZklpRlFWaXBVbFVkbm9wbmRIbXRxZjREanhFUVZ3R3JHYUQ3RUFIWEFHQjQ5eUdrWXhlNExYY0dwcNIBzgFBVV95cUxObzg4MjY2SHlDcnVYVDg1N2lweGJ1Z1pDcEttbW1OejZzSEFrTGtRNTRvMGZhcUl2emZtMlFXNFRxWks1T0tOWUFrUlQxT0NYTXZTUDlqUEotNnl1VmRLdExoTWxDYmMyUU03NnhHSVRKNUU4WnFZQ29SQWM2NUtEYnJRdmsyaC13LUROU1Y0enVhVVVVcFlxR29RMF9uZm9GSTNCdEQ5aTRsMk90YmdPYnd6d0o3YlphNlNGSUxmRmp4aXFiWW02VE9ac0hiUQ?oc=5",
+    "date": "Tue, 29 Dec 2026 07:04:29 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "low",
+    "capture_confidence_score": 50,
+    "matched_risk_terms": [
+      "incident"
+    ],
+    "matched_platform_terms": [
+      "mistral"
+    ],
+    "discovered_at": "2026-12-29T09:30:21.813953+00:00",
+    "issue_number": 431,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/431"
   }
 ]
