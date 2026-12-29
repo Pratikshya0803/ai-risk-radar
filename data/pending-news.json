@@ -1207,5 +1207,105 @@
     "discovered_at": "2026-12-28T17:44:59.971250+00:00",
     "issue_number": 425,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/425"
+  },
+  {
+    "id": "03c311f70eb83efb5d15",
+    "platform": "Mistral",
+    "company": "Mistral AI",
+    "type": "operational",
+    "severity": "low",
+    "headline": "'We cannot confirm precisely what data was present': Mistral reveals security incident hit AI 'vibe' sandboxes - TechRadar",
+    "summary": "Unverified discovery. Matched risk signals: incident. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "TechRadar",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbWpKd1U4bV9zOFhvYTJPVUlaVHZiT1RWYzBHNldLZUlQYkdETjA5NWFsT1hQVm15dXNNNUM0bEN5UjVGZmlRck5tVldXNVJ5UVVNVlRpbnRSbU9vS08ySWwwUDZzQ05CNGdsN3lOdmZQNGhvOTk3VXJ6aWpaRV9KS2NvOVBqTkVWb0ZWVXktT1h0UjRvX3diNG02MXRfYmxVd3ZuYmk5THZFQ2NFYkFPQkhXWGxod0JVNHAtUjdqMU4yRms4dVRnN2xqZmJQdzBlenA4SExPNE5fUWhM?oc=5",
+    "date": "Mon, 28 Dec 2026 16:15:46 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "low",
+    "capture_confidence_score": 50,
+    "matched_risk_terms": [
+      "incident"
+    ],
+    "matched_platform_terms": [
+      "mistral"
+    ],
+    "discovered_at": "2026-12-29T01:51:40.795638+00:00",
+    "issue_number": 426,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/426"
+  },
+  {
+    "id": "857c7634e0af3bbefaab",
+    "platform": "Mistral",
+    "company": "Mistral AI",
+    "type": "security",
+    "severity": "high",
+    "headline": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved - The Hacker News",
+    "summary": "Unverified discovery. Matched risk signals: hack. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "The Hacker News",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HNWJobVpaMFF5bmJtSlVwelVMcVA4QkhqbjNTeDk0VmhsVHNQVWkxazJXTkczX2UzeG10eEVXMVBmaXp3clJwWVZ0TC10bFNLaFdobmU3cXZnRHRtbU9wNFZmS00wQTduaUNWV2NGdHpQRWplVnBFUHJyYVZPdw?oc=5",
+    "date": "Mon, 28 Dec 2026 04:34:00 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 55,
+    "matched_risk_terms": [
+      "hack"
+    ],
+    "matched_platform_terms": [
+      "mistral"
+    ],
+    "discovered_at": "2026-12-29T01:51:40.795843+00:00",
+    "issue_number": 427,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/427"
+  },
+  {
+    "id": "9d81d2312209ecd2a43d",
+    "platform": "Mistral",
+    "company": "Mistral AI",
+    "type": "security",
+    "severity": "high",
+    "headline": "French AI startup Mistral suffers security breach affecting its coding workspaces - ET Enterprise AI",
+    "summary": "Unverified discovery. Matched risk signals: security breach. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "ET Enterprise AI",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNX01HQmxxaFdMLWZBelZ3b0REN21FVXRCeHRxZnhfZG1oUk1zWE5ldUZrVThpaU9PVmZpdjF1eHdFWnpPQkc5UUx3ZmFRU01oRHRpOElpTWhqR2NYYjYwdDgwMkFzYjZ5LXZOYmFDS1RaZTh5b0F2MEVvVkJQX1RIWXgtbnJfSXpPRGNEalFDckZQQTVUZ0lBOVNuOVpYTDRIQmM0d0NJVllPcEJ5TGh2OW1LTDNtWVR3Ml9MZ2dIMWFpOVZaQng1MVVxZU5jVnNBTHVxZzhFWnRMbjFOM1ZsNmk1dlBKUEYyU3ZR0gHwAUFVX3lxTE4zMV9yU21fdFBaQVZiWFhSdDllT0xZMUQxWU51VmxVVG0xWGpkWGNKblNLbS1JRlVhTm41Mm41RVZJRF84MXUtel9fZFRNM0FhV1pLQnNZOVdtV3loYUdWTmJ6U1BHaktCWEdqR0pxZ0I2dHZmTG9MZzFQWkMwUmtWanNjZmFJUi14MVZkYWh2NEpCSGNYVUQzajk4d1M3V0hYTFd5d2hyRm9rMlVIVy1fNjRKcVJJSE9QWkYxY1Nqamt1MW15LU9GUXpaNGRJNkdzSmVpdGFsUS1JRHE4Q0w1MWZDdkFKUE95UkxqUFJaRA?oc=5",
+    "date": "Mon, 28 Dec 2026 09:57:56 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 55,
+    "matched_risk_terms": [
+      "security breach"
+    ],
+    "matched_platform_terms": [
+      "mistral"
+    ],
+    "discovered_at": "2026-12-29T01:51:40.795969+00:00",
+    "issue_number": 428,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/428"
+  },
+  {
+    "id": "7ffbcaca3424bdcaf41a",
+    "platform": "Mistral",
+    "company": "Mistral AI",
+    "type": "security",
+    "severity": "high",
+    "headline": "Mistral AI discloses research sandbox cyberattack and customer credential exposure - TechGig",
+    "summary": "Unverified discovery. Matched risk signals: cyberattack. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "TechGig",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbXNvcFhhN0V0X1VUa0VtQXhFU3dicUdoN2FEYmRyS01weWZIX2U4dXdZQkExdzg0cl9pSVd0VHoyLUFJM2F4WHJTS2RpU25QeXdHcmFGYmhvV1dWbDZrLWdpZnhzVGhEQXlWa1lkTGlJZ0p6ZjhLOEtOMVN2QURfYmRIaWFGVVlKdGtOZVAyU09XaFpRTFFucHpDbjBHZm96ck9zZ0xyTi1qYW9BdU5RNG1Fcy1NRkh3VDNab182ZzJmeDJlRTZSa3lKb9IB0AFBVV95cUxPOXc0X1VDYWtaNFEzNXd1SGY4a0FkVk9oNkNwR2l6WWZZUGdQVTZUcmQtY1k3Y3VtbmNFVHREamZfcl9XNnRRZUtrOFBPcERXMWVJNUZuWElycF9OaU1MQ3lnVTNkVzM5U2xQczIyX0M0YXE3WDdnMFRfX08wSmxZcGxkbmJvVG5BaUN2Q2dYRDVGNThBYVdvV0NVV0JHTnNSVzN3WmJaSkZlWm81UE5BLTNCaks1UXd1d3RjNGREZkRYaGpVMkJRWmg2WGNhdjhp?oc=5",
+    "date": "Mon, 28 Dec 2026 16:54:29 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 55,
+    "matched_risk_terms": [
+      "cyberattack"
+    ],
+    "matched_platform_terms": [
+      "mistral"
+    ],
+    "discovered_at": "2026-12-29T01:51:40.796227+00:00",
+    "issue_number": 429,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/429"
   }
 ]
