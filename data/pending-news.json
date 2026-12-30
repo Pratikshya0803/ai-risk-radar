@@ -1588,5 +1588,31 @@
     "discovered_at": "2026-12-30T06:17:47.290397+00:00",
     "issue_number": 440,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/440"
+  },
+  {
+    "id": "113b4c818cd047c3a6f5",
+    "platform": "Gemini",
+    "company": "Google",
+    "type": "security",
+    "severity": "high",
+    "headline": "Google cyberattack: Gemini 4 Hydrogen, Gemini 4 Carbon AI code stolen in hack; why are experts alarmed? - Livemint",
+    "summary": "Unverified discovery. Matched risk signals: cyberattack, hack. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcXB5WU1iOTlTSW5wMUREN1Z4ODVjMmJiV1JzUEk4LW9vTUZVYUV6dFl4Tkh6Z2I4LWc4Rl8xdzNTWnRmeDdYZmlKTUgwdWlGR1hkMjBubHJsQ2FUcFM2ZV9tNnphcEJFOUR0ajJySXhVeDlMR1Q3ZWtlbUhxdU9hdF9KazlNb0wwbGZVRHlTdGJfc211eU9vbG5GaFk5bjJubExHOXczdHA5WHFIS0o4LTZnQmUtajZLMS1qME1IX2lwLW9Dc2w4LVRJaVNJU1I4OHFtNlpzaHNyZllmRWZqMXE2WGFOYUxxR04w0gHwAUFVX3lxTE5BdHBYTTB4eDJib3c3VTZ0Si1mMkxvR0t3bUFtR1dzbkE5bXFzT1lNMXhubE5MRFRjT3MzeDA0MWRhdGtlM1VVODlCSFNFMF9MNF9SNTVDMXJWMlc4aHo3Q1hITTExU042VWlYXzNGbmpNdzhUUmxjSzdFdUlkR1JhbHljMnVNRHFfOHpsRUhETVFsNzlEbkEzLXd5ZnN4b0VORGhjV2M3MDJseHQtRllPeDBXLVJrVEQ2X21UME5pYzdsY1M3VTVUeENhR0ozaGZvTVdWRC02cjhZRUl4SkhLdVBDbWhQZmVPMVJBZnFvQw?oc=5",
+    "date": "Wed, 30 Dec 2026 14:10:41 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 65,
+    "matched_risk_terms": [
+      "cyberattack",
+      "hack"
+    ],
+    "matched_platform_terms": [
+      "gemini"
+    ],
+    "discovered_at": "2026-12-30T15:04:25.878566+00:00",
+    "issue_number": 441,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/441"
   }
 ]
