@@ -1614,5 +1614,32 @@
     "discovered_at": "2026-12-30T15:04:25.878566+00:00",
     "issue_number": 441,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/441"
+  },
+  {
+    "id": "2571ba6748173fcc37a9",
+    "platform": "Gemini",
+    "company": "Google",
+    "type": "security",
+    "severity": "high",
+    "headline": "Google hacked: Code behind advanced Gemini AI models stolen in Christmas cyberattack - The News International",
+    "summary": "Unverified discovery. Matched risk signals: cyberattack, hack, hacked. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "The News International",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZHNVeHVTcWVuZUt0WWVPTHZSRWtlY19ObWdqTjl0S29hVkJOc0RYcm00cUllTVBPdk9YRmNkdTF3aFUxYjQwYTdEdi1BeTEwTV8xY3dMZVJSRDFXVEF5OGVKdDR3ZllsUTZiM01JekxYc05OM2Qya09BUUpOQTRhaHY5RkgwQnpwOFpQWnVRU0RMbXg2RXRBdnNDcmFfay0wdEFibHVIRnV2dXhCdUNNR3llUjJic3lieDFYVUNZeS1jbVHSAb8BQVVfeXFMTkhnZjlLU1BTR240NmtvZHZCRi12bngwMnNqMWU3aGJPbzA5SlFUOFZCWFZKYy1ubFQ0OERRWnhMaV9DSWVURXROUC1FZTkybGkyeENvUnFURzI1akY4R3FhY1BZSlExdzBzRUdxZUNlUkMyaWp2UEE1R2t0c2V6LUE4VjlPalQ0b0ZPdWJyb1NLbzZDeXUtcWl5aGhBbjZJV0hOX0otZThaczRrTjhwZGNKYnp4SHJlQzRjNmVlaE0?oc=5",
+    "date": "Wed, 30 Dec 2026 15:06:00 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "high",
+    "capture_confidence_score": 75,
+    "matched_risk_terms": [
+      "cyberattack",
+      "hack",
+      "hacked"
+    ],
+    "matched_platform_terms": [
+      "gemini"
+    ],
+    "discovered_at": "2026-12-30T21:20:06.400224+00:00",
+    "issue_number": 442,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/442"
   }
 ]
