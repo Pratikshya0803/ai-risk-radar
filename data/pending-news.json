@@ -1536,5 +1536,57 @@
     "discovered_at": "2026-12-29T23:34:12.109824+00:00",
     "issue_number": 438,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/438"
+  },
+  {
+    "id": "2df17605ccdf75926b8e",
+    "platform": "Gemini",
+    "company": "Google",
+    "type": "security",
+    "severity": "high",
+    "headline": "Google says hacker stole code from 2 Gemini AI models - Yahoo Finance",
+    "summary": "Unverified discovery. Matched risk signals: hack. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTzRsTm5lVkp1SndjclNLMDdsUEl2aHF6TWstaFJIN1dDQnFQSXMtbUtkVFpua3lNdHhscjV0bGhzQUFKMGhzSk1hbTdsUmVncGNvWjZTY3IxY3RkSFFETmRQUEhkVm44MENZU2RYa1gtcWJLWnJBUEhsSmdjU2NhU0pCX2VjNHBLMzVJVjNNaHpWSlA0SFMzWGZJcUZydFFJNzVEemI0NTdid0hSaW5KeHRxVQ?oc=5",
+    "date": "Tue, 29 Dec 2026 14:39:05 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 55,
+    "matched_risk_terms": [
+      "hack"
+    ],
+    "matched_platform_terms": [
+      "gemini"
+    ],
+    "discovered_at": "2026-12-30T06:17:47.290194+00:00",
+    "issue_number": 439,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/439"
+  },
+  {
+    "id": "61b17bc3eb4562130906",
+    "platform": "Gemini",
+    "company": "Google",
+    "type": "security",
+    "severity": "high",
+    "headline": "Gemini AI hacking — Google AI Source Code Breached in Cyber Attack - The Korea Daily",
+    "summary": "Unverified discovery. Matched risk signals: cyber attack, hack, hacking. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "The Korea Daily",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zamJWbGZoci03STZSYzFLbnh0b0d3bFlaeDRITDZQX2ZuemtSZjdrLVNCVWVnOXJUbDBSNGhjcWpTd3pEZWkzNHlIRmluVWFjeDZ3emR2QQ?oc=5",
+    "date": "Wed, 30 Dec 2026 01:15:01 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "high",
+    "capture_confidence_score": 75,
+    "matched_risk_terms": [
+      "cyber attack",
+      "hack",
+      "hacking"
+    ],
+    "matched_platform_terms": [
+      "gemini"
+    ],
+    "discovered_at": "2026-12-30T06:17:47.290397+00:00",
+    "issue_number": 440,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/440"
   }
 ]
