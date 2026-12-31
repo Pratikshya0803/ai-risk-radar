@@ -1641,5 +1641,30 @@
     "discovered_at": "2026-12-30T21:20:06.400224+00:00",
     "issue_number": 442,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/442"
+  },
+  {
+    "id": "af656f8c324b71c38474",
+    "platform": "Mistral",
+    "company": "Mistral AI",
+    "type": "operational",
+    "severity": "low",
+    "headline": "France's Mistral says security incident hit sandboxes - Reuters",
+    "summary": "Unverified discovery. Matched risk signals: incident. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFI0RHpqbEw2WUNwM2FlbTdGQkhsME8xaU8wekFhRU10N2RmZ2prMlozSmd3ZWVQWVM0RjU4RUJGeE1IT1lIU21MZDhtRTZlMTdlSVR4c29QYk45VmhFakxiVnZxYXl1NnNoMVg0czJWZWY1c3BxUUdNeUNlUlN2eHhxWmdGMW5YbTR6NjUySVNVRU1CX1A4N3IwSjhKNU1JZklld2NWSnY?oc=5",
+    "date": "Sun, 27 Dec 2026 23:58:00 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "low",
+    "capture_confidence_score": 50,
+    "matched_risk_terms": [
+      "incident"
+    ],
+    "matched_platform_terms": [
+      "mistral"
+    ],
+    "discovered_at": "2026-12-31T02:39:21.906596+00:00",
+    "issue_number": 443,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/443"
   }
 ]
