@@ -1666,5 +1666,30 @@
     "discovered_at": "2026-12-31T02:39:21.906596+00:00",
     "issue_number": 443,
     "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/443"
+  },
+  {
+    "id": "535850c7866eb0ef5b77",
+    "platform": "Llama",
+    "company": "Meta",
+    "type": "security",
+    "severity": "high",
+    "headline": "Has an AI model been stolen before the Gemini hack? The LLaMA leak, the Google engineer case and Mistral - Nacionale",
+    "summary": "Unverified discovery. Matched risk signals: hack. Manual verification required before publication.",
+    "source": "Google News RSS",
+    "source_name": "Nacionale",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTzNxbzZ2YksxYk5HalR4V08xU0dEZVdDWEhDZEQ1UV8xTXN6aThtekZ1Rm1vSEtaTTZwaDNrQW5rMWtvRVhKSTR5T3h1cVdHemg3T1VTUlBoMlphZWxqaVg1V01faFhFWDh1ZjhqempUYWpTZ1kwQmR0WnIwMEYzcTQ2ck9zNU0yWXRQZno3VnYzeTZTakh0OEh6VWhFX1Fab05qN1ZJM094MjBURl8yUHU0ekRmUDNOMjRj?oc=5",
+    "date": "Tue, 29 Dec 2026 23:42:18 GMT",
+    "status": "UNVERIFIED",
+    "capture_confidence": "medium",
+    "capture_confidence_score": 55,
+    "matched_risk_terms": [
+      "hack"
+    ],
+    "matched_platform_terms": [
+      "llama"
+    ],
+    "discovered_at": "2026-12-31T10:49:01.791808+00:00",
+    "issue_number": 444,
+    "issue_url": "https://github.com/Pratikshya0803/ai-risk-radar/issues/444"
   }
 ]
